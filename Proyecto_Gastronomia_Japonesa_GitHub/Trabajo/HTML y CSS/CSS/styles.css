@@ -1,0 +1,481 @@
+body{
+    background-color: #000000;
+    margin:0;
+    width: 100%;
+    padding: 0;
+}
+*{
+    box-sizing: border-box;
+}
+/* Contenedor de Titulo */    
+.Fondo_arriba {
+    background-color: #000000;
+    width: 100%;
+    height: 100px;
+    display: flex;      
+    align-items: center;   
+    gap: 15px;     /* centra verticalmente */      
+}
+/* Titulo Principal*/    
+h1{
+    color: #FFD700;
+    font-family: Merriweather;
+    text-size-adjust: 80%;
+    width:80%;
+    text-align: center;
+    padding: 0;
+    margin: 10px;
+    font-family: 'Merriweather', serif;
+}
+/* Logo */    
+.batch-g-149-png {
+    background-color: rgb(255, 3, 3);
+    border: 3px solid #FFD700;
+    border-radius: 50%;         /* círculo perfecto */
+    width: 5%;
+    height: 80%;
+    margin-left: 50px;
+}
+.Linea_amarilla {
+    background:#ffd900;
+    height: 0px;
+    padding: 5px 0 0 0;
+    width: 100%;
+}
+/* Parte 1*/    
+/* Menu Inicio */    
+.ing_esp {
+    color:  #ffffff;
+    display: flex;
+    font-size: 80%;
+    text-align: left;
+    text-decoration: none; 
+    padding: 0;
+}
+.inicio1 {        
+    color: #ce1316;
+    font-size: 80%;
+    text-align: left;
+    text-decoration: none; 
+    margin-left: 2%;
+    font-family: Merriweather;
+    font-weight: 300;
+}
+.Menu1 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+    width: 100%;
+    font-family: 'Merriweather', serif;
+    font-size: 20px;
+    text-align: center;
+    padding: 15px 0;
+}
+
+/* Fondo Principal del Inicio */    
+.Fondoinicio 
+{
+    width: 100%;
+    height: 500px;
+    display: block;
+    background: url(../Imagenes/Fondoinicio.jpg) center fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/*Parte 2, gastronomia  */  
+/* Sud titulo Gastronomia y Menu*/      
+.Gastronomiatitulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+    width: 100%;
+    min-height: 120px;
+}
+.imagen3
+{
+width: 15%;
+height: 100%;
+padding: 0;
+display: flex;
+}
+.imagen4
+{
+width: 15%;
+height: 100%;
+padding: 0;
+display: flex;
+margin: 0;
+}
+h2 {
+background-color: #000;
+color: #FFD700;
+width: 100%;
+font-family: Merriweather;
+font-size: 20px;
+text-align: center;
+margin: top 0;
+font-family: 'Merriweather', serif;
+
+}
+
+/* Imagen y cuadros de: Suchi, Ramen y Tempura*/ 
+
+.Imagenes {
+height: 100%;
+display: flex;
+gap: 25px;              /* separación entre imágenes */
+flex-wrap: wrap;        /* permite que bajen si no caben */
+justify-content: center;
+padding-bottom: 100px;
+}
+.cuadrados {
+width: 100%;           /* tamaño fijo */
+height: 200px;          /* mismo alto */
+object-fit: cover;      /* recorta para que todas se vean iguales */
+background-color:  #FFD700;
+transition: all 0.3s ease;
+}
+/* bordes y texto */
+.bordes {
+background-color: #000000;
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: stretch;
+gap: 15px;
+flex-wrap: wrap;
+}
+
+.fondocomida {
+background-color: #000000;
+width: 100%;
+min-height: 500px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.texto1{
+color: #FFD700;
+font-family: Roboto Slab;
+width: 100%;
+height: 6%;
+margin: 0%;
+padding: 0% 0 0% 4px;
+
+}
+.texto2{
+color: #B4B4B4;
+font-family: Roboto Slab;
+line-height: 30px;
+width: 90%;
+text-align: left;
+margin-bottom: 5%;
+font-size: 80%;
+}
+/* Boton*/
+.texto3 {
+font-family: 'Merriweather', serif;
+font-weight: 300;
+display: inline-block;
+background-color: #CE1316;
+color: #FFFFFF;
+text-decoration: none;
+padding: 10px 20px;
+border-radius: 5px;
+font-size: 1rem;
+box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+transition: all 0.3s ease;
+text-align: center;
+}
+.texto4{
+color: #FFD700;
+font-family: Roboto Slab;
+width: 100%;
+height: 6%;
+margin: 0%;
+padding: 3% 0 0% 1%;
+}
+
+/* efecto hover */
+.texto3:hover {
+background-color: #a50f12; 
+transform: scale(1.05);     
+}
+.texto3:focus,
+.ing_esp:focus {
+    outline: 3px solid #FFFFFF;
+    outline-offset: 3px;
+}
+
+.cuadradoborde {
+border: 2px solid #FFD700;
+border-radius: 10px;
+width: 20%;
+min-height: 400px;
+background-color: #000000;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+align-items: center;
+padding: 10px;
+box-sizing: border-box;
+}
+
+
+/* Celular */
+@media (max-width: 768px){
+.texto1 {
+font-size: 0.8rem; 
+transform: scale(1.05); 
+/* más pequeño */
+.batch-g-149-png{
+    height: 100%;
+    width: 80%;
+}
+}
+
+.texto2 {
+font-size: 0.7rem; 
+line-height: 1.3;
+}
+
+.texto3 {
+font-size: 0.6rem;
+height: 20px;
+padding: 5px 10px;
+text-align: center;
+align-items: center;
+}
+.texto4 {
+font-size: 0.8rem; 
+transform: scale(1.05);
+}
+.cuadrados {
+width: 100%;
+height: 128px;
+object-fit: cover;
+}
+
+.batch-g-149-png{
+width: 15%;
+height: 50%;
+margin-left: 1%;
+}
+}
+
+.imagen3,
+.imagen4 {
+width: clamp(80px, 32%, 150px);
+height: auto;
+}
+
+.menu3{
+display: flex;
+width: 100%;
+gap: 1%;
+justify-content: center;  /* centra horizontalmente */                    
+background-color: #000000;
+font-family: 'Merriweather', serif;  
+padding-bottom: 1%;
+padding-top: 2%;
+}
+.decoracion{
+background-color: #000000;
+width: 100%;
+height: 200px;
+justify-content: space-between;
+display: flex;
+}
+.decoracion1{
+width: 100%;
+height: 100%;
+display: flex;
+
+}
+.decoracion2{
+width: 100%;
+height: 100%;
+display: flex;
+}
+/* Creditos */
+.creditos{
+display: flex;          /* activa flexbox */
+justify-content: center;
+align-items: center;
+width: 100%;
+background-color: #ce1316; /* opcional */
+}
+.txcreditos {
+margin: 0;
+padding: 10px;
+color: #fff;
+font-family: Roboto Slab;
+font-size: 80%;
+width: 50%;             /* ocupa la mitad */
+text-align: left;
+}
+.imagencreditos{
+background-color: rgb(255, 3, 3);
+border: 4px solid #FFD700;
+border-radius: 50%;         /* círculo perfecto */
+width: 7%;
+margin: 10px 10px 10px 0;
+border: solid #FFD700;
+}
+.espacio{
+background-color: #000;
+width: 100%;
+height: 60px;
+}
+.espacio2{
+background-color: #000;
+width: 100%;
+height: 70px;
+}
+
+
+@media (max-width: 768px) {
+    .cuadradoborde {
+        width: 45%;
+        min-height: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cuadradoborde {
+        width: 90%;
+        .batch-g-149-png{
+    height: 100%;
+    width: 80%;
+}
+    }
+}
+
+/* ================================
+   FASE 4: elementos dinámicos
+   ================================ */
+
+/* Menú desplegable */
+.nav-principal {
+    background: #000000;
+    width: 100%;
+    padding: 10px 16px;
+    font-family: 'Merriweather', serif;
+    position: relative;
+    z-index: 20;
+}
+.nav-lista {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 34px;
+    margin: 0;
+    padding: 0;
+}
+.nav-lista li { position: relative; }
+.nav-lista a {
+    display: block;
+    color: #FFD700;
+    text-decoration: none;
+    padding: 12px 14px;
+    border-radius: 5px;
+}
+.nav-lista a:hover,
+.nav-lista a:focus {
+    color: #000000;
+    background: #FFD700;
+    outline: 2px solid #FFFFFF;
+    outline-offset: 2px;
+}
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    list-style: none;
+    padding: 6px;
+    margin: 0;
+    background: #111111;
+    border: 1px solid #FFD700;
+    border-radius: 6px;
+    box-shadow: 0 5px 12px rgba(0,0,0,.45);
+}
+.nav-item.menu-abierto > .submenu { display: block; }
+.submenu a { white-space: nowrap; }
+
+/* Mensaje personalizado */
+.bienvenida {
+    background:#FFD700;
+    color: #000000;
+    text-align: center;
+    padding: 12px 16px;
+    font-family: 'Merriweather', serif;
+    font-size: 1rem;
+}
+.bienvenida p { margin: 0; }
+
+/* Slider de imágenes */
+.slider {
+    width: min(900px, 92%);
+    margin: 24px auto;
+    text-align: center;
+    background: #000000;
+}
+.slider-contenedor {
+    position: relative;
+    height: clamp(210px, 42vw, 430px);
+    overflow: hidden;
+    border: 3px solid #FFD700;
+    border-radius: 12px;
+    background: #000000;
+}
+.slider-imagen {
+    display: none;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.slider-imagen.activa { display: block; }
+.slider-boton {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 0;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    background: rgba(0,0,0,.75);
+    color: #FFD700;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+.slider-boton:hover,
+.slider-boton:focus {
+    background: #FFD700;
+    color: #000000;
+    outline: 2px solid #FFFFFF;
+}
+.slider-boton.anterior { left: 12px; }
+.slider-boton.siguiente { right: 12px; }
+.slider-indicador {
+    color: #FFD700;
+    font-family: 'Roboto Slab', serif;
+    margin: 8px 0;
+}
+
+@media (max-width: 600px) {
+    .nav-lista { gap: 2px; }
+    .nav-lista a { padding: 10px 8px; font-size: .85rem; }
+    .submenu { min-width: 165px; }
+    .slider { width: 96%; }
+    .slider-boton { width: 38px; height: 38px; }
+}

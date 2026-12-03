@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Website about traditional Japanese gastronomy">
+<meta name="keywords" content="Japan, Sushi, Ramen, Tempura, Japanese tea">
+<meta name="author" content="Camila">
+<link rel="icon" href="../../Imagenes/batch_g149.png">
+<title>Japanese Gastronomy</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../HTML y CSS/CSS/styles.css">
+</head>
+<body>
+<!-- Part 1: Header -->
+<header class="Fondo_arriba">
+    <img
+        class="batch-g-149-png"
+        src="../Imagenes/batch_g149.png"
+        alt="Japanese gastronomy website logo">
+    <h1 class="titulo">Japanese Gastronomy</h1>
+</header>
+<div class="Linea_amarilla"></div>
+<!-- Language menu -->
+<nav class="Menu1" aria-label="Language selection">
+    <a class="ing_esp"
+    href="../../HTML y CSS Ingles/HTML/Index_Ingles.html">
+        ENG
+    </a>
+    <a class="ing_esp"
+    href="../../HTML y CSS/HTML/Index.html">
+        /ESP
+    </a>
+</nav>
+
+<!-- Dynamic gastronomy and culture navigation -->
+<nav class="nav-principal" aria-label="Main navigation">
+  <ul class="nav-lista">
+    <li><a href="Index_Ingles.html">Home</a></li>
+    <li class="nav-item">
+      <a href="#gastronomia" aria-haspopup="true" aria-expanded="false">Gastronomy ▾</a>
+      <ul class="submenu">
+        <li><a href="Paginas/Sushi.html">Sushi</a></li>
+        <li><a href="Paginas/Ramen.html">Ramen</a></li>
+        <li><a href="Paginas/Tempura.html">Tempura</a></li>
+      </ul>
+    </li>
+    <li class="nav-item">
+      <a href="#cultura" aria-haspopup="true" aria-expanded="false">Japanese culture ▾</a>
+      <ul class="submenu">
+        <li><a href="Paginas/Ceremoniadelte.html">Tea ceremony</a></li>
+        <li><a href="Paginas/Modales.html">Table manners</a></li>
+        <li><a href="Paginas/Festival.html">Festivals</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+<!-- Personalized message with JavaScript -->
+<section class="bienvenida" aria-live="polite">
+  <p id="mensaje-bienvenida">Welcome to our journey through Japan.</p>
+</section>
+
+<!-- Image slider -->
+<section class="slider" aria-label="Japanese gastronomy gallery">
+  <div class="slider-contenedor">
+    <img class="slider-imagen activa" src="../Imagenes/Sushi2.jpg" alt="Traditional sushi dish">
+    <img class="slider-imagen" src="../Imagenes/Ramen2.jpg" alt="Traditional ramen bowl">
+    <img class="slider-imagen" src="../Imagenes/Tempura2.jpg" alt="Japanese tempura preparation">
+    <button class="slider-boton anterior" type="button" aria-label="Previous image">&#10094;</button>
+    <button class="slider-boton siguiente" type="button" aria-label="Next image">&#10095;</button>
+  </div>
+  <p class="slider-indicador" aria-live="polite">1 / 3</p>
+</section>
+
+<!-- Main background image -->
+<div class="Fondoinicio"></div>
+<div class="Linea_amarilla"></div>
+<!-- Main content -->
+<main>
+    <!-- Part 2: Japanese Gastronomy -->
+    <section class="Gastronomiatitulo">
+        <img
+            class="imagen4"
+            src="../Imagenes/Imagen3.png"
+            alt="Japanese decorative illustration">
+        <div>
+            <h2>Japanese Gastronomy</h2>
+        </div>
+        <img
+            class="imagen4"
+            src="../Imagenes/Imagen4.png"
+            alt="Japanese decorative illustration">
+    </section>
+    <div class="espacio" id="gastronomia">
+        Gastronomy
+    </div>
+    <!-- Sushi, Ramen and Tempura -->
+    <section class="fondocomida" aria-label="Japanese dishes">
+        <div class="Imagenes">
+            <!-- Sushi -->
+            <article class="cuadradoborde">
+                <img
+                    src="../Imagenes/Sushi.png"
+                    class="cuadrados"
+                    alt="Traditional Japanese sushi dish">
+                <h3 class="texto1">Sushi - 寿司</h3>
+                <p class="texto2">
+                    Sushi is a Japanese dish made with rice seasoned with
+                    vinegar and accompanied by fish, seafood, or vegetables,
+                    served in small portions.
+                </p>
+                <a
+                    href="../../HTML y CSS Ingles/HTML/Paginas/Sushi.html"
+                    class="texto3">
+                    Learn more
+                </a>
+            </article>
+            <!-- Ramen -->
+            <article class="cuadradoborde">
+                <img
+                    src="../Imagenes/Ramen.png"
+                    class="cuadrados"
+                    alt="Traditional Japanese ramen dish">
+                <h3 class="texto1">Ramen - ラーメン</h3>
+                <p class="texto2">
+                    Ramen is a Japanese soup made with wheat noodles in
+                    broth, such as chicken, pork, miso, or soy broth,
+                    accompanied by ingredients such as meat, egg, seaweed,
+                    and vegetables.
+                </p>
+                <a
+                    href="../../HTML y CSS Ingles/HTML/Paginas/Ramen.html"
+                    class="texto3">
+                    Learn more
+                </a>
+            </article>
+            <!-- Tempura -->
+            <article class="cuadradoborde">
+                <img
+                    src="../Imagenes/Tempura.png"
+                    class="cuadrados"
+                    alt="Traditional Japanese tempura dish">
+                <h3 class="texto1">Tempura - 天ぷら</h3>
+                <p class="texto2">
+                    Tempura is a Japanese dish consisting of vegetables,
+                    seafood, or fish coated in a light batter and fried in
+                    oil. It is characterized by being crispy and delicate.
+                </p>
+                <a
+                    href="../../HTML y CSS Ingles/HTML/Paginas/Tempura.html"
+                    class="texto3">
+                    Learn more
+                </a>
+            </article>
+        </div>
+    </section>
+    <div class="Linea_amarilla"></div>
+    <!-- Part 3: Japanese Culture -->
+    <section class="Gastronomiatitulo" id="cultura">
+        <h2>Japanese Culture</h2>
+    </section>
+    <div class="espacio2">
+        Gastronomy
+</div>
+<!-- Tea Ceremony, Table Manners and Festivals -->
+<section class="fondocomida" aria-label="Japanese culture">
+    <div class="Imagenes">
+        <!-- Tea Ceremony -->
+        <article class="cuadradoborde">
+            <img
+                src="../Imagenes/Te.jpg"
+                alt="Traditional Japanese tea ceremony"
+                class="cuadrados">
+            <h3 class="texto4">
+                Tea Ceremony
+            </h3>
+            <p class="texto2">
+                The Japanese tea ceremony symbolizes harmony, respect,
+                purity, and tranquility; it combines elegant gestures,
+                traditional utensils, and contemplative Zen philosophy.
+            </p>
+            <a
+                href="../../HTML y CSS Ingles/HTML/Paginas/Ceremoniadelte.html"
+                class="texto3">
+                Learn more
+            </a>
+        </article>
+        <!-- Table Manners -->
+        <article class="cuadradoborde">
+            <img
+                src="../Imagenes/Etiqueta.jpg"
+                alt="People following traditional Japanese table manners"
+                class="cuadrados">
+            <h3 class="texto4">
+                Table Manners
+            </h3>
+            <p class="texto2">
+                Japanese table manners reflect respect, harmony, and
+                consideration: expressing gratitude, using chopsticks
+                correctly, avoiding rude gestures, and sharing meals
+                politely.
+            </p>
+            <a
+                href="../../HTML y CSS Ingles/HTML/Paginas/Modales.html"
+                class="texto3">
+                Learn more
+            </a>
+        </article>
+        <!-- Traditional Festivals -->
+        <article class="cuadradoborde">
+            <img
+                src="../Imagenes/Festival.jpg"
+                alt="Traditional Japanese festival"
+                class="cuadrados">
+            <h3 class="texto4">
+                Traditional Festivals
+            </h3>
+            <p class="texto2">
+                Traditional Japanese festivals celebrate nature, gods,
+                and community; they include music, dances, floats,
+                lanterns, food, and shared spiritual gratitude.
+            </p>
+            <a
+                href="../../HTML y CSS Ingles/HTML/Paginas/Festival.html"
+                class="texto3">
+                Learn more
+            </a>
+        </article>
+    </div>
+</section>
+<!-- Decoration -->
+<div class="decoracion">
+<div>
+    <img
+        src="../Imagenes/decoracion.png"
+        alt="Japanese decorative element"
+        class="decoracion1">
+</div>
+<div>
+    <img
+        src="../Imagenes/decoracion2.png"
+        alt="Japanese decorative element"
+        class="decoracion2">
+    </div>
+</div>
+</main>
+<!-- Credits -->
+<div class="Linea_amarilla"></div>
+<footer class="creditos">
+    <p class="txcreditos">
+        UNAD academic project, Multimedia Engineering.
+    </p>
+    <p class="txcreditos">
+        Design and production: Camila Onatra.
+    </p>
+    <p class="txcreditos">
+        Sources: Japanese Culture.
+    </p>
+    <img
+        class="imagencreditos"
+        src="../Imagenes/batch_g149.png"
+        alt="Japanese gastronomy website logo">
+</footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
+
